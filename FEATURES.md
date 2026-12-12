@@ -1,4 +1,6 @@
-# Ace’s Extra Settings 0.2.22
+# Ace’s Extra Settings 0.2.25
+
+FB MM native Game DLL edition. Install through Game DLLs; see README.txt.
 
 ## Set your kickoff and return units
 
@@ -30,8 +32,8 @@ This switch works with one controller and full-team control. Play Now, online ga
 
 ## Keep your choices
 
-Each Dynasty has its own settings. The mod reads the league's identity from the game. Renaming a save file does not make a new league. A saving helper can keep working if you close MMC while that game is still open. It leaves when the game session ends.
+Each Dynasty has its own settings. The mod reads the league's identity from the game. Renaming a save file does not make a new league. A saving helper can keep working if you close FB MM while that game is still open. It leaves when the game session ends.
 
-Copies of MMC on the same Windows account share the ExtraSettings data folder. Older settings stay available during an update. If the game or another mod changes a control this version needs, the affected feature can stay off. The report names the part that could not start or save.
+Installations on the same Windows account share the ExtraSettings data folder. Older settings stay available during an update. If the game or another mod changes a control this version needs, the affected feature can stay off. The report names the part that could not start or save.
 
-This mod works on its own. See **ExtraSettings-Player-Guide.pdf** in the ZIP for pictures and help.
+This mod works on its own.

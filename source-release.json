@@ -1,13 +1,13 @@
 {
-  "format": 2,
-  "version": "0.2.22",
+  "version": "0.2.25",
+  "tag": "fbmm-v0.2.25",
   "repository": "ArtVsTheWorld/DynastyCOT",
-  "revision": "bef29fe9f6da128ee019237d3bdfe2f3e2fbcfc2",
+  "revision": "c04a88407aa86f8b2014a3bd84811d2df0366c2d",
   "modulePath": "Modules/ExtraDynastySettings",
-  "archive": "ExtraSettings-0.2.22.zip",
-  "archiveSha256": "6c76950442d990216480cfc3fd9387a63c2d0555586e1eb04be228913a33a794",
-  "dllSha256": "9ca1cc96e1047548a4113053dd5394dd42ec4429d72430c558dea14039f964cb",
-  "playerGuideSha256": "a95595f6a7bcfc2ac072621b598d68dfc39c179b3dce61b627249ceca0816369",
-  "fourFileZip": true,
-  "publicBaseline": "0.2.21"
+  "distribution": "FB MM Game DLL",
+  "archive": "ExtraSettings-0.2.25-FBMM.zip",
+  "archiveSha256": "44f1a034a27d9b6d1a5f83b5acdb8304cf77658e8bb6ecef288d2bf5289a5a92",
+  "dllSha256": "572d5580ba31867f35f32c008c25e75b4b568407c0a9a3ef269a710a88ec5587",
+  "publicBaseline": "0.2.22",
+  "verification": "ExtraSettings-0.2.25-verification.json"
 }
